@@ -10,4 +10,4 @@ run_worker_first = ["/api/*"]
 
 [[r2_buckets]]
 binding = "MEDIA_BUCKET"
-bucket_name = "ruang-baca-media"
+bucket_name = "media-library"

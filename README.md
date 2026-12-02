@@ -16,7 +16,7 @@ Perpustakaan media dalam Bahasa Melayu: galeri gambar, pemain audio dan dokumen 
 
 ## Persediaan Cloudflare
 
-1. Cipta bucket R2 bernama `ruang-baca-media` atau tukar `bucket_name` di `wrangler.toml`.
+1. Pastikan bucket R2 bernama `media-library` wujud, atau tukar `bucket_name` di `wrangler.toml`.
 2. Salin `.dev.vars.example` kepada `.dev.vars` dan isikan `DATABASE_URL`, `ADMIN_EMAIL` dan `ADMIN_SETUP_KEY` sendiri. Dalam PowerShell:
 
    ```powershell
@@ -34,7 +34,7 @@ Perpustakaan media dalam Bahasa Melayu: galeri gambar, pemain audio dan dokumen 
 5. Tetapkan rahsia untuk produksi, cipta bucket R2 jika belum wujud, dan lancarkan:
 
    ```powershell
-   npx.cmd wrangler r2 bucket create ruang-baca-media
+   npx.cmd wrangler r2 bucket create media-library
    npx.cmd wrangler secret put DATABASE_URL
    npx.cmd wrangler secret put ADMIN_EMAIL
    npx.cmd wrangler secret put ADMIN_SETUP_KEY
